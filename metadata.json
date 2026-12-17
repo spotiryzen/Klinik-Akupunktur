@@ -1,0 +1,6 @@
+{
+  "name": "Klinik Meridian Sp.Ak",
+  "description": "Sistem Informasi Klinik Dokter Spesialis Akupunktur Medik dengan Manajemen Pasien, Janji Temu, RME, Antrian WhatsApp n8n, dan Pembayaran Digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
